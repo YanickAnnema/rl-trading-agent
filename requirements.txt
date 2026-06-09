@@ -1,0 +1,6 @@
+numpy>=1.24
+pandas>=2.0
+pytest>=7.0
+# optional, for real market data and search-volume features:
+# yfinance>=0.2
+# pytrends>=4.9
